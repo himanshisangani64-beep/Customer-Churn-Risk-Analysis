@@ -14,15 +14,15 @@
 | 02 | [🎯 Problem Statement](#-2-problem-statement) |
 | 03 | [✨ Key Features](#-3-key-features) |
 | 04 | [🔄 Project Workflow](#-4-project-workflow) |
-| 05 | [🗄️ SQL Data Analysis](#-5-sql-data-analysis) |
+| 05 | [📊 SQL Data Analysis](#-5-sql-data-analysis) |
 | 06 | [📗 Excel Data Analysis](#-6-excel-data-analysis) |
 | 07 | [📊 Customer Churn Overview Dashboard](#-7-customer-churn-overview-dashboard) |
 | 08 | [👥 Customer Churn Information Dashboard](#-8-customer-churn-information-dashboard) |
 | 09 | [📈 Key Performance Indicators (KPIs)](#-9-key-performance-indicators-kpis) |
 | 10 | [🔍 Business Insights](#-10-business-insights) |
 | 11 | [❓ Business Questions](#-11-business-questions) |
-| 12 | [🎛️ Interactive Dashboard Features](#-12-interactive-dashboard-features) |
-| 13 | [🛠️ Tech Stack](#-13-tech-stack) |
+| 12 | [📊 Interactive Dashboard Features](#-12-interactive-dashboard-features) |
+| 13 | [📊 Tech Stack](#-13-tech-stack) |
 | 14 | [🏆 Project Advantages](#-14-project-advantages) |
 | 15 | [🚀 Future Scope](#-15-future-scope) |
 | 16 | [🙏 Acknowledgements](#-16-acknowledgements) |
@@ -121,7 +121,7 @@ Analyzing customer behavior manually makes it difficult to identify churn patter
         Recommendations
 ```
 
-# 🗄️ 5. SQL Data Analysis
+# 📊 5. SQL Data Analysis
 
 SQL was used to extract, filter, summarize, and analyze customer subscription data.
 
@@ -365,7 +365,7 @@ Customers with fewer than 5 sessions were identified. Comparing churn rates acro
 
 Customer feedback analysis can help identify satisfaction patterns. Comparing average feedback scores and churn rates between active and churned customers is necessary to validate this relationship.
 
-# 🎛️ 12. Interactive Dashboard Features
+# 📊 12. Interactive Dashboard Features
 
 | Feature | Functionality |
 |---|---|
@@ -379,7 +379,7 @@ Customer feedback analysis can help identify satisfaction patterns. Comparing av
 | Dashboard Navigation | Switches between dashboard pages |
 | Customer Details | Displays individual customer records |
 
-# 🛠️ 13. Tech Stack
+# 📊 13. Tech Stack
 
 | Tool / Technology | Purpose |
 |---|---|
