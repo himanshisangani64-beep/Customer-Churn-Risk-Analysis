@@ -166,6 +166,8 @@ SQL was used to extract, filter, summarize, and analyze customer subscription da
 
 Microsoft Excel was used for customer data preparation, segmentation, and analysis.
 
+![Customer Churn Overview Dashboard](Dashboard%20Image/Excel%20Image/Customer%20Churn%20Risk.png)
+
 ### Excel Operations
 
 - Data Cleaning and Formatting
@@ -204,6 +206,8 @@ This formula categorizes customers into different age groups for demographic ana
 
 ### 1. Overview
 
+![Customer Churn Overview Dashboard](Dashboard%20Image/PowerBI%20Image/Overview.png)
+
 The Customer Churn Overview Dashboard provides a comprehensive analysis of customer retention, subscription performance, customer engagement, and churn trends.
 
 It helps understand active versus churned customers, subscription-wise churn, monthly trends, and customer feedback patterns.
@@ -239,6 +243,8 @@ The Overview Dashboard helps businesses monitor customer retention, understand s
 # 👥 8. Customer Churn Information Dashboard
 
 ### 1. Overview
+
+![Customer Churn Overview Dashboard](Dashboard%20Image/PowerBI%20Image/Customer%20Churn%20Info.png)
 
 The Customer Churn Information Dashboard focuses on individual customer records, customer inactivity, age-group analysis, and customer feedback.
 
